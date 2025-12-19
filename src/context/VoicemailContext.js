@@ -13,7 +13,8 @@ export const VoicemailProvider = ({ children }) => {
     limit: 50,
     offset: 0,
     sortBy: 'timestamp',
-    sortDirection: 'DESC'
+    sortDirection: 'DESC',
+    workflow_name: 'all'
   });
   const [pagination, setPagination] = useState({
     total: 0,

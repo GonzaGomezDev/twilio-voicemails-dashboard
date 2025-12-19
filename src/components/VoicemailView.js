@@ -33,9 +33,12 @@ const VoicemailView = ({ manager }) => {
     <div style={{ display: 'flex', flexDirection: 'column', height: '100%' }}>
       <div style={{ padding: '10px 16px', borderBottom: '1px solid #e1e3ea' }}>
         <h1 style={{ fontSize: '20px', margin: '0 0 16px 0' }}>Voicemails</h1>
+      </div>
+
+      <div>
         <VoicemailFilters 
-          filters={filters} 
-          onFilterChange={handleFilterChange} 
+            filters={filters} 
+            onFilterChange={handleFilterChange} 
         />
       </div>
       
@@ -52,7 +55,7 @@ const VoicemailView = ({ manager }) => {
       )}
       
       <div style={{ display: 'flex', flex: 1, overflow: 'hidden' }}>
-        <div style={{ width: '350px', borderRight: '1px solid #e1e3ea', overflow: 'auto' }}>
+        <div style={{ minWidth: '400px', borderRight: '1px solid #e1e3ea', overflow: 'auto' }}>
           <VoicemailList 
             voicemails={voicemails}
             isLoading={isLoading}
